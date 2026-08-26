@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "portugues-tecnico-claro",
+  "version": "0.1.0",
+  "description": "Linguagem controlada para português técnico, portada do ASD-STE100. A skill reescreve texto denso ou ambíguo em frases curtas, de sentido único, voz ativa e sujeito explícito.",
+  "author": {
+    "name": "Lucca Mendonça",
+    "url": "https://github.com/luccamendonca"
+  },
+  "repository": "https://github.com/luccamendonca/portugues-tecnico-claro",
+  "license": "MIT",
+  "keywords": [
+    "portugues",
+    "pt-br",
+    "linguagem-controlada",
+    "asd-ste100",
+    "simplified-technical-english",
+    "technical-writing",
+    "desambiguacao",
+    "clareza"
+  ],
+  "skills": [
+    "./"
+  ]
+}

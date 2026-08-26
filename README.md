@@ -84,6 +84,8 @@ Quatro motivos:
 
 ## Instalação
 
+### Por `git clone`
+
 ```bash
 # Claude Code
 git clone https://github.com/luccamendonca/portugues-tecnico-claro.git \
@@ -95,6 +97,17 @@ git clone https://github.com/luccamendonca/portugues-tecnico-claro.git \
 ```
 
 Nenhuma configuração adicional. O harness lê o `SKILL.md` e aciona a skill pelos gatilhos do frontmatter.
+
+### Como plugin do Claude Code
+
+O Claude Code também instala este repositório como plugin. Você ganha uma versão declarada e o comando `claude plugin update`.
+
+```bash
+claude plugin marketplace add luccamendonca/portugues-tecnico-claro
+claude plugin install portugues-tecnico-claro@portugues-tecnico-claro
+```
+
+O suporte a plugin é aditivo e vive inteiro em `.claude-plugin/`. O `plugin.json` declara `"skills": ["./"]`, e esse valor aponta para o `SKILL.md` que já está na raiz. Nenhum arquivo existente muda de lugar, e o `git clone` acima continua valendo para os outros harnesses.
 
 ## Uso
 
