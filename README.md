@@ -100,14 +100,16 @@ Nenhuma configuração adicional. O harness lê o `SKILL.md` e aciona a skill pe
 
 ### Como plugin do Claude Code
 
-O Claude Code também instala este repositório como plugin. Você ganha uma versão declarada e o comando `claude plugin update`.
+O Claude Code também instala este repositório como plugin. Você ganha uma versão declarada e o comando `claude plugin update portugues-tecnico-claro`.
 
 ```bash
 claude plugin marketplace add luccamendonca/portugues-tecnico-claro
 claude plugin install portugues-tecnico-claro@portugues-tecnico-claro
 ```
 
-O suporte a plugin é aditivo e vive inteiro em `.claude-plugin/`. O `plugin.json` declara `"skills": ["./"]`, e esse valor aponta para o `SKILL.md` que já está na raiz. Nenhum arquivo existente muda de lugar, e o `git clone` acima continua valendo para os outros harnesses.
+Escolha um caminho por vez. Se você já clonou este repositório para `~/.claude/skills/`, o plugin instalado tem precedência, e o Claude Code avisa que a cópia clonada não carregou.
+
+O suporte a plugin é aditivo e vive inteiro em `.claude-plugin/`. O `SKILL.md` continua na raiz. O `plugin.json` declara `"skills": ["./"]` e torna essa escolha explícita. Nenhum arquivo existente muda de lugar, e o `git clone` acima continua valendo para os outros harnesses.
 
 ## Uso
 
